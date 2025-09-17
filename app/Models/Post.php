@@ -10,6 +10,8 @@ class Post extends Model
     protected $fillable = [
         'title',
         'body',
+        'scheduled_at',
+        'status',
         'user_id',
     ];
 
