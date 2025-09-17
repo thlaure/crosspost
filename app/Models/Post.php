@@ -12,6 +12,7 @@ class Post extends Model
         'body',
         'scheduled_at',
         'status',
+        'slug',
         'user_id',
     ];
 
